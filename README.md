@@ -22,7 +22,3 @@ Me apasionan las ventas, resolver problemas y crear sistemas. Convirtiendo ideas
 - **Segundo lugar en la Feria de Proyectos del ITM (2026):** coautor de una investigación sobre la calidad del código generado por modelos de inteligencia artificial.
 - **Hackatón en Morelia, sector finanzas:** responsable de monetización, precio, mercado y competencia.
 
-## Contacto
-¿Te interesa el software o quieres platicar de un proyecto? Escríbeme a aldair.cris26@gmail.com
-
-Michoacán, México
